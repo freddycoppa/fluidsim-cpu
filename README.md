@@ -4,6 +4,8 @@ An interactive 2D fluid simulation written in JavaScript and rendered with the H
 
 This project implements a CPU-based Eulerian fluid solver. Density is carried through a velocity field, user input injects smoke and motion, and the result is visualized as colorful fluid-like motion directly in the browser.
 
+[Access the simulation here](https://freddycoppa.github.io/fluidsim-cpu/)
+
 ## Features
 
 * Interactive mouse-driven fluid input
